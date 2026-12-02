@@ -1,0 +1,7 @@
+def options():
+    print("Domination")
+    print("Team Deathmatch")
+    print("Headquarters")
+
+int(input("enter 1, 2 or 3"))
+options()
