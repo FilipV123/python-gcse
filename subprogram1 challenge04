@@ -6,7 +6,7 @@ def options():
     print("Exit")
 options()
 choice = int(input("\nchoose 1,2,3,4 0r 5 "))
-while choice != 1 or 2 or 3 or 4 or 5:
+while choice > 5:
     print("\ninvalid choice")
     choice = int(input("\nchoose 1,2,3,4 0r 5"))
 if choice == 1:
